@@ -2,8 +2,8 @@
 
 An automated sales assistant that **qualifies every new lead with AI, replies in the lead's own language within seconds, logs it to a CRM sheet, and alerts the owner on Telegram when a hot lead arrives**, running 24/7 with no human in the loop.
 
-**Live demo:** fill the form at [srt-kratos.pages.dev](https://srt-kratos.pages.dev) (section "Request an automation"). 🎬 Video demo (34s):** [watch on YouTube](https://youtube.com/shorts/ocne_b6Fow4)
-
+**Live demo:** fill the form at [srt-kratos.pages.dev](https://srt-kratos.pages.dev) (section "Request an automation"). 
+**🎬 Video demo (34s):** [watch on YouTube](https://youtube.com/shorts/ocne_b6Fow4)
 ---
 
 ## The problem
